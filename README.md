@@ -112,6 +112,18 @@ September and December.
   intended for modern dates.
 - iOS appearance settings may change widget colors and background rendering.
 
+## Ideas & Future Development
+
+Potential improvements for upcoming versions:
+
+- **Annual daylight curve** — Visualize daylight duration throughout the year, including the current position, equinoxes and solstices.
+- **Daylight change curve** — Visualize the daily gain or loss of daylight (first derivative).
+- **Daylight acceleration** — Calculate the second derivative to determine whether daylight is increasing or decreasing at an accelerating or decelerating rate.
+- **Seasonal milestones** — Highlight upcoming equinoxes, solstices, and periods of maximum daylight gain or loss.
+- **Astronomical notifications** — Optional local notifications for equinoxes and solstices.
+
+Future development should preserve the project's core principles: privacy by default, on-device calculations, minimal dependencies, and no mandatory internet connection.
+
 ## References
 
 - NOAA Global Monitoring Laboratory, [Solar Calculation Details](https://gml.noaa.gov/grad/solcalc/calcdetails.html)
